@@ -94,7 +94,7 @@ Hands-on notes and labs as I specialize. Current focus: **Azure (AZ-104)**, Terr
 
 - 🐳 [cloud-devops-lab](https://github.com/Manueh9/cloud-devops-lab) — Cloud/DevOps notes & labs
 - 🔐 [security-lab](https://github.com/Manueh9/security-lab) — Cybersecurity notes & labs
-- 🤖 [ml-lab](https://github.com/Manueh9/ml-lab) — ML/AI notes & labs · [mlp-from-scratch](https://github.com/Manueh9/mlp-from-scratch) — a neural net built from scratch
+- 🤖 [ml-lab](https://github.com/Manueh9/ml-lab) — ML/AI notes & labs
 - 🧑‍💻 [CSharp-LeetCode](https://github.com/Manueh9/CSharp-LeetCode) — algorithm & logic practice in C#
 
 ---
